@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, Impact, Haettenschweiler, "Arial Narrow Bold",
+    sans-serif;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 50vh;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+.header h1 {
+  font-size: 2em;
+  margin: 0.2em 0;
+  font-weight: bold;
+}
+
+.header p {
+  max-width: 1000px;
+  margin: 0.2em 0 1em 0;
+}
+
+a {
+  border: 1px solid #666;
+  padding: 1em 2em;
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  background-color: white;
+  color: #333;
+  border-color: white;
+}
+
+.web-development,
+.section-digital {
+  background-color: #e6e6e6;
+  padding: 50px 50px;
+}
+
+.web-development h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.two-columns {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.two-columns p {
+  flex: 1;
+  max-width: 450px;
+  line-height: 1.6;
+}
+
+.services {
+  background-color: #333;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cards-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  flex-wrap: wrap;
+  display: flex;
+  flex-direction: column;
+  min-height: 300px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background-color: #fff;
+  color: #333;
+}
+
+.card h2 {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.card p {
+  flex-grow: 1;
+  line-height: 2.2;
+}
+.section-digital h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.company-details {
+  display: flex;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.contact-us,
+.about-company {
+  flex: 1;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.contact-us {
+  background-color: #2196f3;
+}
+
+.about-company {
+  background-color: #333;
+}
+
+.company-details h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.company-details p {
+  max-width: 600px;
+  margin: 0 auto 10px auto;
+  line-height: 1.6;
+}
+
+a.no-hover {
+  text-decoration: none;
+  border: none;
+  color: white;
+  pointer-events: auto;
+}
+
+a.no-hover:hover {
+  text-decoration: none;
+  border: none;
+  color: white;
+  background-color: transparent;
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 40px;
+  font-size: 14px;
+  background-color: #000;
+  color: #fff;
+}
+
+.site-footer a {
+  color: #2196f3;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-left,
+.footer-right {
+  flex: 1;
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.footer-right a {
+  font-weight: normal;
+  text-decoration: none;
+  border: none;
+}
+
+.footer-right a:hover {
+  text-decoration: underline;
+}
