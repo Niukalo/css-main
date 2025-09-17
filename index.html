@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CSS Grid Responsive Site</title>
+    <title>CSS Table</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
@@ -15,97 +15,113 @@
     <link rel="stylesheet" href="./assets/style.css" />
   </head>
   <body>
-    <header class="header">
-      <h1>Welcome to Acme Web Solutions</h1>
-      <p>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci eum
-        error earum soluta voluptatum nisi laboriosam eos saepe asperiores
-        dolorum.
-      </p>
-      <a href="#">Read More</a>
-    </header>
-    <main>
-      <section class="web-development">
-        <h2>Web & Application Development</h2>
-        <div class="two-columns">
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe sint
-            eligendi possimus? Unde officiis magnam laborum ipsa distinctio
-            odio, vero dolores
-          </p>
-          <p>
-            dicta aliquam aperiam repellendus. Perferendis officiis deserunt
-            velit voluptas nobis sequi animi totam, accusantium, ex eius quia,
-            natus quo?
-          </p>
-        </div>
-      </section>
-
-      <section class="services">
-        <div class="cards-container">
-          <article class="card">
-            <h2>Web Development</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-              culpa neque quo eum et quasi velit voluptatum cum maiores
-              exercitationem.
-            </p>
-          </article>
-
-          <article class="card">
-            <h2>Mobile Applications</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-              culpa neque quo eum et quasi velit voluptatum cum maiores
-              exercitationem.
-            </p>
-          </article>
-
-          <article class="card">
-            <h2>Tech Marketing</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-              culpa neque quo eum et quasi velit voluptatum cum maiores
-              exercitationem.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section class="section-digital">
-        <h2>We handle all of your digital needs</h2>
-        <p>
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime nam
-          rerum vel earum error fugiat cupiditate, dolore eius! Minus,
-          explicabo.
-        </p>
-      </section>
-      <section class="company-details">
-        <article class="contact-us">
-          <h2>Contact Us</h2>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eum,
-            suscipit. Rerum ducimus a quod, ut et voluptas obcaecati unde fuga.
-          </p>
-          <a href="mailto:contact@acmewebsolutions.test" class="no-hover">contact@acmewebsolutions.test</a>
-        </article>
-
-        <article class="about-company">
-          <h2>About Our Company</h2>
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio
-            earum porro deserunt, deleniti, quae facere repudiandae, officiis
-            est exercitationem nobis iusto doloremque! Soluta excepturi in aut
-            suscipit amet temporibus quo?
-          </p>
-        </article>
-      </section>
-    </main>
-    <footer class="site-footer">
-      <p class="footer-left">Acme Web Solutions</p>
-      <p class="footer-right">
-        Project By
-        <a href="https://traversymedia.com" target="_blank">Traversy Media</a>
-      </p>
-    </footer>
+    <div class="container">
+      <table class="legacy-table">
+            <thead>
+                <tr>
+                    <th colspan="2" class="header">Pocket Edition</th>
+                </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="version-cell" rowspan="1">1.0.7</td>
+                <td class="feature-cell" rowspan="1">Lorem ipsum dolor sit amet.</td>
+              </tr>
+            </tbody>
+            <table class="legacy-table">
+            <thead>
+                <tr>
+                    <th colspan="3" class="header">Bedrock Edition</th>
+                </tr>
+                <tbody>
+                  <tr>
+                    <td class="version-cell" rowspan="1">1.10.0</td>
+                    <td class="version-cell" rowspan="1">beta 1.10.0.3</td>
+                    <td class="feature-cell" rowspan="1">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</td>
+                  </tr>
+                  <tr>
+                    <td class="version-cell" rowspan="1">1.11.0</td>
+                    <td class="version-cell" rowspan="1">beta 1.11.0.4</td>
+                    <td class="feature-cell" rowspan="1">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</td>
+                  </tr>
+                  <tr>
+                    <td class="version-cell" rowspan="1">1.17.0</td>
+                    <td class="version-cell" rowspan="1">beta 1.17.0.50</td>
+                    <td class="feature-cell" rowspan="1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut ipsum labore fugiat odit, reprehenderit minus.</td>
+                  </tr>
+                </tbody>
+        <table class="legacy-table">
+            <thead>
+                <tr>
+                    <th colspan="6" class="header">Legacy Console Edition</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="version-cell" rowspan="2">TU1</td>
+                    <td class="version-cell" rowspan="5">CU1</td>
+                    <td class="version-cell" rowspan="4">1.0</td>
+                    <td class="version-cell" rowspan="5">Patch 1</td>
+                    <td class="version-cell" rowspan="6">1.0.1</td>
+                    <td class="feature-cell">Added paintings.</td>
+                </tr>
+                <tr>
+                    <td class="feature-cell">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore tempore ipsum consequatur accusamus enim assumenda, nobis necessitatibus?</td>
+                </tr>
+                <tr>
+                    <td class="version-cell" rowspan="2">TU11</td>
+                    <td class="feature-cell">The limit for paintings in a world has been increased.</td>
+                </tr>
+                <tr>
+                    <td class="feature-cell">
+                        A message is now displayed when the maximum paintings are reached.
+                    </td>
+                </tr>
+                <tr>
+                    <td class="version-cell">TU14</td>
+                    <td class="version-cell">1.04</td>
+                    
+                    
+                    <td class="feature-cell">Added new painting canvas 'Wither'.</td>
+                </tr>
+                <tr>
+                    <td class="version-cell">TU43</td>
+                    <td class="version-cell">CU33</td>
+                    <td class="version-cell">1.36</td>
+                    <td class="version-cell">Patch 13</td>
+                    
+                    <td class="feature-cell">
+                        Added sounds for paintings.
+                    </td>
+                </tr>
+                <tr>
+                    <td class="version-cell"></td>
+                    <td class="version-cell"></td>
+                    <td class="version-cell">1.90</td>
+                    <td class="version-cell"></td>
+                    <td class="version-cell"></td>
+                    <td class="feature-cell">
+                        The item texture of paintings has been changed.
+                    </td>
+                </tr>
+                
+            </tbody>
+              <table class="legacy-table">
+            <thead>
+                <tr>
+                    <th colspan="2" class="header">New Nintendo 3DS Edition</th>
+                </tr>
+                <tbody>
+                  <tr>
+                    <td class="version-cell" rowspan="2">0.1.0</td>
+                    <td class="feature-cell">Lorem, ipsum.</td>
+                  </tr>
+                  <tr>
+                    <td class="feature-cell">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, exercitationem perferendis magni vitae ad rem nemo mollitia.</td>
+                  </tr>
+                </tbody>
+            </thead>
+        </table>
+    </div> 
   </body>
 </html>
